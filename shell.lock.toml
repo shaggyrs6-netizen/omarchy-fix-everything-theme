@@ -1,0 +1,13 @@
+# Opaque field keeps the lock prompt readable over every wallpaper.
+[lock]
+background = "#11161D"
+background-alpha = 1.0
+text = "#E6EDF3"
+placeholder = "#AAB6C5"
+text-error = "#FF929B"
+border = "hyprland.active-border"
+border-active = "hyprland.active-border"
+border-error = "#FF929B"
+border-alpha = 1.0
+selection = "#2DD4BF"
+selection-alpha = 0.35
